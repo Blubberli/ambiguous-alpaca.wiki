@@ -1,3 +1,6 @@
+the json can be validated with online tools:
+https://jsonlint.com/
+
 {
   "train_data_path": "/home/neele/PycharmProjects/ambigous-alpaca/tests/data_multiclassification/train.txt",
   "validation_data_path": "/home/neele/PycharmProjects/ambigous-alpaca/tests/data_multiclassification/val.txt",
