@@ -13,5 +13,5 @@
 | embeddings                  | model type | dropout | hidden size | transformations | valid loss | valid f1 |
 |-----------------------------|------------|---------|-------------|-----------------|------------|----------|
 | encow-sample-compounds.fifu | pretrain comp - classify with additional input          | 0.8     | 2600         |   50              | 2.35747,    | 0.58138  |
-| encow-sample-compounds.fifu | basic twoword          | 0.0     | 2600         |   50              | 1.94746,    | 0.54378  |
-| encow-sample-compounds.fifu | basic twoword          | 0.8     | 2600         |   --              | 1.70716,    | 0.52755  |
+| encow-sample-compounds.fifu | basic twoword          | 0.0     | 2600         |   --              | 1.94746,    | 0.54378  |
+| encow-sample-compounds.fifu | transweigh twoword with additional input          | 0.8     | 2600         |   30             | 1.70716,    | 0.52755  |
