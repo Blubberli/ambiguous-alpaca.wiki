@@ -6,6 +6,7 @@
 | encow-sample-compounds.fifu | transweigh with additional input           | 0.8     | 7400         | 50                | 2.04504    | 0.56112  |
 | encow-sample-compounds.fifu | basic twoword          | 0.6     | 7400         |     --            | 1.82306    | 0.55775  |
 | encow-sample-compounds.fifu |   basic twoword         | 0.0     | 300         |        --         | 1.79743,    | 0.56963  |
+| encow-sample-compounds.fifu |   two compmodels (model 1 = trained on coarse grained), both optimized         | 0.8     | 5000         |        50        | 2.04326    | 0.57665  |
 
 ## coarse-grained
 | embeddings                  | model type | dropout | hidden size | transformations | valid loss | valid f1 |
