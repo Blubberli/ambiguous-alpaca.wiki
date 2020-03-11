@@ -1,4 +1,4 @@
-# Welcome to the ambigous-alpaca wiki!
+# Welcome to the ambiguous-alpaca wiki!
 
 ### Implementation Guidelines:
 * take an issue that is assigned to you or that is assigned to no one and assign yourself
