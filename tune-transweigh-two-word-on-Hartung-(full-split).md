@@ -22,3 +22,14 @@ validation_metric: f1
 | english-skipgram-mincount-50-ctx-10-ns-5-dims-300.fifu | 0.4     | 300         | 5              |  5.49434  |  0.04380 |
 | english-skipgram-mincount-50-ctx-10-ns-5-dims-300.fifu | 0.4     | 400         | 5              |   5.43339 |  0.00043 |
 | english-skipgram-mincount-50-ctx-10-ns-5-dims-300.fifu | 0.4     | 500         | 5              |   7.77960  |  0.07266 |
+
+
+## tune dropout
+
+| embeddings                                             | dropout | hidden size | transformations | valid loss | valid f1 |
+|--------------------------------------------------------|---------|-------------|-----------------|------------|----------|
+| english-skipgram-mincount-50-ctx-10-ns-5-dims-300.fifu | 0.0     | 200         | 5              |  6.64565   | 0.10965 |
+| english-skipgram-mincount-50-ctx-10-ns-5-dims-300.fifu | 0.2     | 200         | 5              | 7.33946   |   0.06652|
+| english-skipgram-mincount-50-ctx-10-ns-5-dims-300.fifu | 0.4     | 200         | 5              |  6.06013  |  0.08059|
+| english-skipgram-mincount-50-ctx-10-ns-5-dims-300.fifu | 0.6     | 200         | 5              |  5.46203   | 0.00057  |
+| english-skipgram-mincount-50-ctx-10-ns-5-dims-300.fifu | 0.8     | 200         | 5              |  5.44534  | 0.00703 |
