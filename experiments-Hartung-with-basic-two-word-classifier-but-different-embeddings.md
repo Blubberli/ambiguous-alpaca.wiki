@@ -1,4 +1,4 @@
-##encow embeddings
+## encow embeddings
 
 
 | dataset                                             | dropout | hidden size | valid loss | valid f1 |
