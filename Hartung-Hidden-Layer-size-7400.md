@@ -1,6 +1,6 @@
 ## basic two word classifier 
-| dataset   |                                          | dropout | hidden size | transformations | valid loss | valid f1 |
-|--------------------------------------------------------|-------------|-----------------|------------|----------|
+| dataset                                           | dropout | hidden size | transformations | valid loss | valid f1 |
+|--------------------------------------------------------|-------------|-------------|-----------------|------------|----------|
 | encow-adj-n.fifu | 0.0     | 7400       | n/a              |  3.51692,   |  0.34545  |
 | encow-adj-n.fifu | 0.2     | 7400       | n/a              |  3.51841   |  0.36587 |
 | encow-adj-n.fifu | 0.4     | 7400       | n/a              |   3.51108  |  0.34139 |
