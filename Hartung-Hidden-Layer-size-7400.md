@@ -14,8 +14,8 @@
 
 
 ## transweigh with adding single embedding, early stopping on f1 
-| dataset                                             | dropout | hidden size | transformations | valid loss |
-|--------------------------------------------------------|-------------|-----------------|------------|----------|
+| dataset                                             | dropout | hidden size | transformations | valid loss | valid f1 |
+|--------------------------------------------------------|-------------|-------------|-----------------|------------|----------|
 | encow-adj-n.fifu | 0.2     | 7400       | 5              |  3.56250  |  0.34534 |
 | encow-adj-n.fifu | 0.2     | 7400       | 10              |  3.53833  | 0.36135  |
 | encow-adj-n.fifu | 0.2     | 7400       | 30              |  3.55231  |  0.34666 |
