@@ -22,4 +22,4 @@
 
 ## Neele
 1. ranking experiments
-⋅⋅⋅ write code for matrix model
+    write code for matrix model
