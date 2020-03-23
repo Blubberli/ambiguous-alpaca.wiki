@@ -1,5 +1,6 @@
 ## compound relation as supporting task 
 (train transweigh model on predicting compound relations, load saved, best model and predict adjective noun relations)
+pretrain on coarse-grained data (also on fine-grained?)
 dataset: Hartung (train on Tratz)
 embeddings: TACL embeddings 
 try out: different transformation numbers, with add_single_words or without 
