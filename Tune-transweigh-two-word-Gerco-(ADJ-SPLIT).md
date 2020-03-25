@@ -11,7 +11,7 @@
 
 ## tune hidden size
 
-| embeddings                                             | dropout | hidden size | transformations |add_single_word|  valid loss | valid f1 |
+| embeddings                                             | dropout | hidden size | transformations add_single_word||add_single_word|  valid loss | valid f1 |
 |--------------------------------------------------------|---------|-------------|-----------------|------------|----------|
 | german-skipgram-mincount-30-ctx-10-dims-300.fifu | 0.2     | 50          |               |    |    |   |
 | german-skipgram-mincount-30-ctx-10-dims-300.fifu | 0.2     | 100         |              |     |    |   |
@@ -25,7 +25,7 @@
 
 ## tune dropout
 
-| embeddings                                             | dropout | hidden size | transformations |add_single_word|  valid loss | valid f1 |
+| embeddings                                             | dropout | hidden size | transformations add_single_word||add_single_word|  valid loss | valid f1 |
 |--------------------------------------------------------|---------|-------------|-----------------|------------|----------|
 | german-skipgram-mincount-30-ctx-10-dims-300.fifu | 0.0     |          |               |    |    |   |
 | german-skipgram-mincount-30-ctx-10-dims-300.fifu | 0.2     |          |               |     |    |   |
