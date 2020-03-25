@@ -1,6 +1,6 @@
 ## compound relation as supporting task 
 (train transweigh model on predicting compound relations, load saved, best model and predict adjective noun relations)
-- pretrain on fine-grained data, best parameters from last week's experiments: Hidden layer size: 2600, dropout: 0.8, transformation number: 30, add_single_words = True
+- pretrain on fine-grained data, best parameters from last week's experiments
 - dataset: Hartung (train on Tratz)
 - embeddings: TACL embeddings 
 - try out: different transformation numbers, with add_single_words or without 
