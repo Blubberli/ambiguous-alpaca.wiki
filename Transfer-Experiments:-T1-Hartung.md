@@ -7,9 +7,9 @@
 
 | embeddings                                             | dropout | hidden size | transformations |add_single_words| valid loss | valid f1 |
 |--------------------------------------------------------|---------|-------------|-----------------|------------|------------|----------|
-| encow-adj-n.fifu| 0.2     | 7400        |10            |   false  |     |  |
-|  encow-adj-n.fifu| 0.2     | 7400         |50            |  false   |    | |
-|  encow-adj-n.fifu| 0.2     | 7400         |100            |   false    |   |  |
-| encow-adj-n.fifu| 0.2     | 7400        |10            |   true  |     |  |
-|  encow-adj-n.fifu| 0.2     | 7400         |50            |  true   |    | |
-|  encow-adj-n.fifu| 0.2     | 7400         |100            |   true    |   |  |
+| encow-sample-compounds.fifu| 0.2     | 7400        |10            |   false  | 6.04320  | 0.02955 |
+|  encow-sample-compounds.fifu| 0.2     | 7400         |50            |  false   |  8.05380  |0.06910 |
+| encow-sample-compounds.fifu| 0.2     | 7400         |100            |   false    |  5.46265 |  0.03450|
+| encow-sample-compounds.fifu| 0.2     | 7400        |10            |   true  |  3.56010   |  0.34299|
+|  encow-sample-compounds.fifu| 0.2     | 7400         |50            |  true   |  3.49994  |0.33206 |
+|  encow-sample-compounds.fifu| 0.2     | 7400         |100            |   true    | 3.52836  | 0.34310 |
